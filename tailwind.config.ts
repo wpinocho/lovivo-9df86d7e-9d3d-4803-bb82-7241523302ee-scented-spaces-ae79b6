@@ -18,6 +18,9 @@ export default {
 			}
 		},
 		extend: {
+			fontFamily: {
+				serif: ['Playfair Display', 'Georgia', 'serif'],
+			},
 			colors: {
 				border: 'hsl(var(--border))',
 				input: 'hsl(var(--input))',
@@ -61,7 +64,15 @@ export default {
 					'accent-foreground': 'hsl(var(--sidebar-accent-foreground))',
 					border: 'hsl(var(--sidebar-border))',
 					ring: 'hsl(var(--sidebar-ring))'
-				}
+				},
+				gold: 'hsl(var(--gold))',
+				bronze: 'hsl(var(--bronze))',
+				sage: 'hsl(var(--sage))',
+				plum: 'hsl(var(--plum))',
+				cream: 'hsl(var(--cream))',
+				taupe: 'hsl(var(--taupe))',
+				dark: 'hsl(var(--dark-bg))',
+				'dark-surface': 'hsl(var(--dark-surface))',
 			},
 			borderRadius: {
 				lg: 'var(--radius)',

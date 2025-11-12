@@ -6,7 +6,7 @@ export const BrandLogoLeft = () => {
 
   if (!logos) {
     return (
-      <h1 className="text-xl font-bold text-black ml-2">OnlineStore</h1>
+      <h1 className="text-2xl font-serif font-bold text-cream ml-2">AROMA</h1>
     )
   }
 
@@ -14,7 +14,7 @@ export const BrandLogoLeft = () => {
 
   if (!mainLogoUrl) {
     return (
-      <h1 className="text-xl font-bold text-black ml-2">OnlineStore</h1>
+      <h1 className="text-2xl font-serif font-bold text-cream ml-2">AROMA</h1>
     )
   }
 
